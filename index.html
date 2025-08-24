@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marcenaria VKM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Loader -->
+  <div id="loading">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Aba de acessibilidade -->
+  <div class="acessibilidade">
+    <button id="toggle-contraste">Contraste</button>
+    <button id="aumentar-fonte">A+</button>
+    <button id="diminuir-fonte">A-</button>
+    <button id="reduzir-animacao">Reduzir Animação</button>
+  </div>
+
+  <!-- Cabeçalho -->
+  <header>
+    <div class="logo">
+      <img src="imagens/vkm.jpeg" alt="Logo Marcenaria VKM">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <h1></h1>
+    <p>Transformando Espaços com Móveis Planejados de Alta Qualidade</p>
+    <a href="#contato" class="btn">Solicite um Orçamento</a>
+  </section>
+
+  <!-- Sobre -->
+   <section id="sobre"></section>
+ <section class="sobre-section">
+  <div class="sobre-container">
+  
+    
+    <!-- Coluna das imagens -->
+    <div class="sobre-imagens">
+      <img src="imagens/vkm.jpeg" alt="Marcenaria" class="img-grande">
+      <div class="img-pequenas">
+        <img src="imagens/IMG-20250314-WA0081.jpg" alt="Detalhe de móveis planejados">
+        <img src="imagens/home offie.jpg" alt="Ambiente planejado">
+      </div>
+    </div>
+
+    <!-- Coluna do texto -->
+    <div class="sobre-texto">
+      <h2>Sobre a VKM Planejados</h2>
+      <p>
+      A Marcenaria VKM Planejados nasceu com o propósito de transformar ambientes em espaços únicos, unindo tradição artesanal e inovação em design.
+
+Trabalhamos com móveis sob medida, desenvolvidos para refletir a identidade e as necessidades de cada cliente, sempre com atenção aos mínimos detalhes.
+
+Nosso compromisso é entregar qualidade, sofisticação e funcionalidade, criando projetos que unem beleza, durabilidade e praticidade para o dia a dia.
+
+Mais do que móveis, oferecemos experiências personalizadas, garantindo que cada espaço conte uma história e seja projetado para durar.
+      </p>
+    
+      <a href="#contato" class="btn-sobre">Saiba Mais</a>
+    </div>
+  </div>
+</section>
+
+  <!-- Serviços -->
+  <section id="servicos">
+    <h2>Serviços</h2>
+    <div class="servicos-container">
+      <div class="servico">
+        <img src="imagens/1000069364.jpg" alt="Cozinhas Planejadas">
+        <h3>Cozinhas Planejadas</h3>
+        <p>Ambientes funcionais e modernos, otimizando cada centímetro.</p>
+      </div>
+      <div class="servico">
+        <img src="imagens/1000069469.jpg" alt="Quartos e Closets">
+        <h3>Quartos e Closets</h3>
+        <p>Espaços personalizados para conforto e organização.</p>
+      </div>
+      <div class="servico">
+        <img src="imagens/home offie.jpg" alt="Home Offices">
+        <h3>Home Offices</h3>
+        <p>Ambientes que estimulam a produtividade com estilo.</p>
+      </div>
+      <div class="servico">
+        <img src="imagens/1000069493.jpg" alt="Móveis Comerciais">
+        <h3>Móveis Comerciais</h3>
+        <p>Soluções sob medida para escritórios e lojas.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfólio -->
+  <section id="portfolio">
+    <h2>Portfólio</h2>
+    <div class="galeria-container">
+      <img src="imagens/IMG-20250314-WA0103.jpg" alt="Projeto 1">
+      <img src="imagens/IMG-20250314-WA0113.jpg" alt="Projeto 2">
+      <img src="imagens/IMG-20250314-WA0120.jpg" alt="Projeto 3">
+      <img src="imagens/projeto4.jpg" alt="Projeto 4">
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-content" id="lightbox-img">
+    <div class="caption"></div>
+  </div>
+
+  <!-- Contato -->
+  <section id="contato">
+    <h2>Agende uma Visita</h2>
+    <form id="form-contato">
+      <label for="nome">Nome Completo:</label>
+      <input type="text" id="nome" name="nome" required>
+
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="telefone">Telefone:</label>
+      <input type="tel" id="telefone" name="telefone" required>
+
+      <label for="data">Data Preferencial:</label>
+      <input type="date" id="data" name="data" required>
+
+      <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" name="mensagem"></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+    <p id="form-feedback"></p>
+
+    <!-- Feedback -->
+<section id="feedback">
+  <h2>Feedback dos Clientes</h2>
+
+  <div class="feedback-carousel">
+    <div class="feedback-card">
+      <div class="user">
+        <img src="imagens/prof diego.jpeg" alt=" Diego">
+        <h4> Diego </h4>
+      </div>
+      <p>O móvel entregue tem alta qualidade nos materiais e encaixe perfeito entre os painéis, sendo possível notar que realmente são personalizados. Contudo, uma medida veio errada e foi consertada com aplicação de espaçador lateral e amortecedores...</p>
+      <div class="stars">★★★★☆</div>
+      <span class="date">junho 2025</span>
+    </div>
+
+    <div class="feedback-card">
+      <div class="user">
+        <img src="imagens/vitinho.jpeg" alt=" vitor">
+        <h4>Vitor do Agro </h4>
+      </div>
+      <p>Eu amei e mais pra frente pretendo fazer mais compras... quero o canto alemão agora e até simulei. Entrega rápida. Bem embalado com toda a informação de montagem e ainda vem com a chave ... super indico</p>
+      <div class="stars">★★★★★</div>
+      <span class="date">junho 2025</span>
+    </div>
+
+    <div class="feedback-card">
+      <div class="user">
+        <img src="imagens/xandeo.jpeg" alt="Xandeco">
+        <h4>Alexandre</h4>
+      </div>
+      <p>Adquiri um balcão planejado com a Marcena e estou extremamente satisfeita! O móvel superou todas as minhas expectativas, acabamento impecável, material de qualidade e design que combinou com o ambiente. Atendimento excelente do início ao fim.</p>
+      <div class="stars">★★★★★</div>
+      <span class="date">maio 2025</span>
+    </div>
+  </div>
+
+  
+  <div class="feedback-dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+
+
+  </section>
+
+  <!-- Botão voltar ao topo -->
+  <button id="topo">&#8679;</button>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+     
+      <div class="footer-social">
+        <a href="#"><img src="imagens/facebook-13.png" alt="Facebook"></a>
+        <a href="#"><img src="imagens/instagram-icon.png" alt="Instagram"></a>
+      </div>
+
+
+
+    <footer id="footer">
+  <div class="footer-container">
+    <!-- Logo -->
+    <div class="footer-logo">
+      <img src="imagens/vkm.jpeg" alt="Logo Marcenaria">
+      <p>Marcenaria VKM - Móveis Sob Medida</p>
+    </div>
+
+    <!-- Localização -->
+    <div class="footer-location">
+      <h3>📍 Nossa Localização</h3>
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3613.9897359607444!2d-50.175894423838585!3d-25.068337018681756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94e8195f7a1047c9%3A0xd5f94bb8e2b8e7a3!2sCol%C3%A9gio%20C%C3%ADvico-Militar%20Dr.%20Epaminondas%20Novaes%20Ribas!5e0!3m2!1spt-BR!2sbr!4v1756064661699!5m2!1spt-BR!2sbr" 
+        width="100%" 
+        height="200" 
+        style="border:0; border-radius: 12px;" 
+        allowfullscreen="" 
+        loading="lazy">
+      </iframe>
+    </div>
+
+    <!-- Contatos -->
+    <div class="footer-contact">
+      <h3>📞 Contato</h3>
+      <p>Telefone: (42) 99966-9648</p>
+      <p>Email: contato@marcenariavkm.com</p>
+      <p>Instagram: @marcenariavkm</p>
+      
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Marcenaria vkm - Todos os direitos reservados.</p>
+  </div>
+
+
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

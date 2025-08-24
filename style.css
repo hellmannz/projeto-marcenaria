@@ -1,0 +1,562 @@
+/* ===== Reset básico ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  color: #333;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  scroll-behavior: smooth;
+}
+
+/* ===== Loader ===== */
+#loading {
+  position: fixed;
+  top:0; left:0;
+  width:100%;
+  height:100%;
+  background:#fff;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index:1000;
+}
+
+.loader {
+  border:8px solid #f3f3f3;
+  border-top:8px solid #ff6f61;
+  border-radius:50%;
+  width:60px;
+  height:60px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {transform: rotate(0deg);}
+  100% {transform: rotate(360deg);}
+}
+
+/* ===== Aba de Acessibilidade ===== */
+.acessibilidade {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  gap: 5px;
+  z-index: 1001;
+}
+
+.acessibilidade button {
+  padding: 5px 10px;
+  background: #333;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+.acessibilidade button:hover {
+  background: #ff6f61;
+}
+
+/* ===== Header ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+  background: #111;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+header .logo img {
+  width: 180px;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+header .logo img:hover {
+  transform: scale(1.1);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ff6f61;
+}
+
+/* ===== Hero ===== */
+.hero {
+  height: 90vh;
+  background: url('imagens/vibrar-cultura-motor-tatuagem-profissional_1303-372.jpg') center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  padding: 0 10px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+}
+
+.hero p {
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+  max-width: 600px;
+}
+
+.hero .btn {
+  padding: 12px 30px;
+  background: #ff6f61;
+  color: #fff;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.hero .btn:hover {
+  background: #e85a4f;
+}
+
+/* ===== Seções ===== */
+section {
+  padding: 80px 10%;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #111;
+}
+
+section p {
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* ===== Serviços ===== */
+.servicos-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.servico {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 250px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.servico img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.servico:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.servico h3 {
+  margin: 15px 0 10px;
+}
+
+.servico p {
+  padding: 0 10px 15px;
+}
+
+/* ===== Portfólio (Galeria) ===== */
+.galeria-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.galeria-container img {
+  width: 100%;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.galeria-container img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* ===== Lightbox ===== */
+.lightbox {
+  display: none;
+  position: fixed;
+  top:0; left:0;
+  width:100%; height:100%;
+  background: rgba(0,0,0,0.9);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.lightbox-content {
+  max-width: 90%;
+  max-height: 80vh;
+}
+
+.close {
+  position: absolute;
+  top:20px;
+  right:30px;
+  font-size:40px;
+  color:#fff;
+  cursor:pointer;
+}
+
+.caption {
+  color: #fff;
+  margin-top: 20px;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+/* ===== Contato ===== */
+form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+button[type="submit"] {
+  padding: 12px;
+  background: #ff6f61;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+button[type="submit"]:hover {
+  background: #e85a4f;
+}
+
+/* ===== Botão voltar ao topo ===== */
+#topo {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: none;
+  background: #ff6f61;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.5rem;
+  z-index: 999;
+  transition: background 0.3s;
+}
+
+#topo:hover {
+  background: #e85a4f;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 40px 10%;
+}
+
+footer .footer-social {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+footer .footer-social img {
+  width: 30px;
+  transition: transform 0.3s;
+}
+
+footer .footer-social img:hover {
+  transform: scale(1.2);
+}
+
+/* ===== Acessibilidade ===== */
+.contraste {
+  background: #000;
+  color: #fff;
+}
+
+.reduzir-animacao * {
+  transition: none !important;
+}
+
+/* ===== Responsividade ===== */
+@media(max-width: 768px){
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .hero p {
+    font-size: 1.1rem;
+  }
+}
+
+
+/* ===== SEÇÃO FEEDBACK ===== */
+#feedback {
+  text-align: center;
+  padding: 60px 20px;
+  background: #f9f9f9;
+  font-family: "Poppins", sans-serif;
+}
+
+#feedback h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #333;
+  font-weight: 600;
+}
+
+/* Carrossel container */
+.feedback-carousel {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  overflow: hidden;
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Cartão individual */
+.feedback-card {
+  background: #fff0f5;
+  border-radius: 15px;
+  padding: 25px;
+  flex: 0 0 300px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease-in-out;
+}
+
+.feedback-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Usuário */
+.user {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.user img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.user-initial {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: #ff5e78;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+/* Texto */
+.feedback-card p {
+  font-size: 0.95rem;
+  color: #444;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+/* Estrelas */
+.stars {
+  font-size: 1.2rem;
+  color: #f7c948;
+  margin-bottom: 5px;
+}
+
+/* Data */
+.date {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+
+
+/* ===== RODAPÉ ===== */
+#footer {
+  background: #222;
+  color: #fff;
+  padding: 40px 20px 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Logo */
+.footer-logo img {
+  width: 120px; /* 🔥 logo reduzida */
+  margin-bottom: 10px;
+}
+
+.footer-logo p {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+/* Localização */
+.footer-location h3,
+.footer-contact h3 {
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+  color: #ff5e78;
+}
+
+/* Contato */
+.footer-contact p {
+  margin: 5px 0;
+  font-size: 0.9rem;
+  color: #ddd;
+}
+
+/* Parte de baixo */
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+
+.sobre-section {
+    padding: 80px 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+}
+
+.sobre-container {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.sobre-imagens {
+    flex: 1;
+}
+
+.sobre-imagens .img-grande {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.sobre-imagens .img-pequenas {
+    display: flex;
+    gap: 10px;
+}
+
+.sobre-imagens .img-pequenas img {
+    width: 50%;
+    border-radius: 12px;
+}
+
+.sobre-texto {
+    flex: 1;
+}
+
+.sobre-texto h2 {
+    font-size: 2rem;
+    color: #1a1a2e;
+    margin-bottom: 20px;
+}
+
+.sobre-texto p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+    color: #444;
+}
+
+.btn-sobre {
+    display: inline-block;
+    background: linear-gradient(90deg, #2563eb, #3b82f6);
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-sobre:hover {
+    opacity: 0.9;
+}
